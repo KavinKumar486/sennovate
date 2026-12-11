@@ -1,6 +1,7 @@
 # Data Engineer Intern Practical Assessment
 
-**Time Limit:** 60-75 minutes | **Stack:** Python 3, requests/httpx, SQLite, pytest
+**Estimated Effort:** 60–75 minutes (No strict timer — complete at your own pace before the deadline)  
+**Stack:** Python 3, requests/httpx, SQLite, pytest
 
 ## Setup
 1. `pip install -r requirements.txt`
@@ -14,5 +15,8 @@
 4. **Tests (`tests/test_pipeline.py`):** Add at least 3 `pytest` tests for PII scrubbing, idempotency, and edge cases.
 
 ## Submission
-1. Push to your GitHub repo and ensure **GitHub Actions** passes (green check).
-2. Submit your Repo URL + a **3-5 minute unedited screen recording** (Loom/Drive) running `pipeline.py` twice, running `pytest -v`, and explaining one undocumented data/security issue you found.
+1. Push your fixes to your **Public** GitHub repository and ensure **GitHub Actions** passes (green checkmark).
+2. Submit your Repo URL + a **3–5 minute unedited screen recording** (Loom or Google Drive) showing:
+   - Running `python pipeline.py` twice and verifying `assets.db` stays at 4 rows.
+   - Running `python -m pytest -v` with all tests passing.
+   - Explaining one undocumented data or security issue you discovered and how you fixed it.
