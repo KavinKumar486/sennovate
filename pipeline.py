@@ -94,6 +94,14 @@ def _scrub(value: Any) -> Any:
     if isinstance(value, list):
         return [_scrub(item) for item in value]
     if isinstance(value, str):
+        stripped = value.strip()
+        if stripped.startswith(("{", "[")):
+            try:
+                embedded = json.loads(stripped)
+            except (TypeError, ValueError):
+                pass
+            else:
+                return json.dumps(_scrub(embedded), sort_keys=True)
         return _EMAIL.sub("[REDACTED]", value)
     return value
 
